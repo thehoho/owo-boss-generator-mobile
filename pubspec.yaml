@@ -1,0 +1,49 @@
+name: owo_boss_app
+description: OwO Boss Command Generator
+version: 0.2.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Image picking from gallery / camera
+  image_picker: ^1.1.2
+
+  # Receive images shared FROM other apps (Discord share sheet)
+  receive_sharing_intent: ^1.8.0
+
+  # Google ML Kit – on-device OCR, no internet needed
+  google_mlkit_text_recognition: ^0.13.1
+
+  # Copy text to clipboard
+  clipboard: ^0.1.3
+
+  # Image decoding in pure Dart (read pixel colors for frame detection)
+  image: ^4.2.0
+
+  # Persistent settings (dark/light mode etc.)
+  shared_preferences: ^2.3.2
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/weapons/
+    - assets/passives/
+    - assets/frames/
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/app_icon/owo-boss.png
+  adaptive_icon_background: "#11131A"
+  adaptive_icon_foreground: assets/app_icon/owo-boss.png
